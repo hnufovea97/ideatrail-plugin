@@ -1,0 +1,8 @@
+{
+  "name": "ideatrail",
+  "owner": { "name": "ideatrail" },
+  "description": "ideatrail 플러그인 배포 저장소예요.",
+  "plugins": [
+    { "name": "ideatrail", "source": "./ideatrail", "description": "AI와 작업한 기획·문서의 변화를 기록하고 날짜를 증명해 둬요." }
+  ]
+}
